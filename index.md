@@ -1,6 +1,6 @@
 # Docs Wallet
 
-**Encrypted document storage. No cloud. No account. No back door.**
+**Encrypted document storage. No cloud. No account.**
 
 ---
 
